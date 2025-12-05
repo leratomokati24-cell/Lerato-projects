@@ -1,0 +1,49 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    color:aliceblue;
+    background-color:#5F9EA0;
+}
+h1 {
+    font-size: 2em;
+    font-weight: italic;
+    color:#2F4F4F;
+}
+p {
+    line-height: 1.5;
+    
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color:#335b5b;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.logo {
+    font-family:"Paytone One", sans-serif;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: bold;
+    color: #5F9EA0;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color:rgb(79, 199, 195);
+    font-weight: 500;
+}
+.nav-links li a:hover {
+    color:#c5b6d3;
+}
+.item img{
+width: 55%;
+height: 200px;
+border-radius: 10px;
+
+}

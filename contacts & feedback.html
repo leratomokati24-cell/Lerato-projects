@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Feedback - Basotho Cultural Heritage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Basotho Cultural Heritage</div>
+    <ul class="nav-links">
+      <li><a href="home.html">home</a></li>
+      <li><a href="clothing.html">Traditional Clothing</a></li>
+      <li><a href="music &dance.html">Music and Dance</a></li>
+      <li><a href="contacts & feedback.html">contact us</a></li>
+      <li><a href="crafts & arts.html">Crafts & Art</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h1>Contact & Feedback</h1>
+    <h2>We'd love to hear from you!</h2>
+    
+    <form class="contact-form" 
+          style="display:flex; flex-direction:column; width:400px; gap:15px;">
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required
+             style="padding:8px; width:100%;">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required
+             style="padding:8px; width:100%;">
+
+      <label for="topic">Topic of Interest:</label>
+      <select id="topic" name="topic" style="padding:8px; width:100%;">
+        <option value="clothing">Traditional Clothing</option>
+        <option value="music">Music & Dance</option>
+        <option value="crafts">Crafts & Art</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required
+                style="padding:8px; width:100%;"></textarea>
+
+      <input type="submit" value="Submit Feedback"
+             style="padding:10px; cursor:pointer;">
+    </form>
+  </main>
+</body>
+</html>
